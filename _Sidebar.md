@@ -3,7 +3,7 @@
 - [Home](Home)
 
 ## 🚀 Getting Started
-- [Installation](Getting-Started/Installation)
+- [Installation](Testing/Test)
 - [Configuration](Getting-Started/Configuration)
 
 ## 🧩 API Reference
