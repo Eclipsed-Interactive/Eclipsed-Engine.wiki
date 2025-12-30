@@ -9,8 +9,8 @@
   <summary>🚀 1.1</summary>
 
 - [Installation](Test)
-  - Hejsan
-  - Another step
+  - iajodjaw
+  - oajwodijaw
 
 </details>
 
