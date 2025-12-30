@@ -5,6 +5,15 @@
   - Hejsan
   - Another step
 
+  <details>
+  <summary>🚀 1.1</summary>
+
+- [Installation](Test)
+  - Hejsan
+  - Another step
+
+</details>
+
 </details>
 
 <details>
