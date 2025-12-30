@@ -6,7 +6,7 @@
 >   >
 >   >   > <details>
 >   >   >   <summary>🔹 1.1.1 MATH 🔹</summary>
->   >
+>   >   >
 >   >   >   - Hejsan
 >   >   >
 >   >   > </details>
