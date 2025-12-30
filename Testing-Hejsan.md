@@ -1,1 +1,0 @@
-AWpdawpkå awdo kapwdk pwakd poawkd powa

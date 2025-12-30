@@ -1,20 +1,12 @@
 > <details>
->   <summary>🚀 🔹 1. GETTING STARTED 🔹</summary>
-
->
->   - [Installation](Test)
->     - Hejsan
->     - Another step
->
+>   <summary>🔹 1. MODULES 🔹</summary>
 >   > <details>
->   >   <summary>🚀 1.1</summary>
->   >
->   >   - [Installation](Test)
->   >     - iajodjaw
->   >     - oajwodijaw
->   >
+>   >   <summary>🔹 1.1 CORE 🔹</summary>
+>   >   > <details>
+>   >   >    <summary>🔹 1.1.1 MATH 🔹</summary>
+>   >   >    - Hejsan
+>   >   ></details>
 >   > </details>
->
 > </details>
 
 > <details>
