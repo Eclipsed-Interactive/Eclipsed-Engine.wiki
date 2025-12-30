@@ -1,9 +1,8 @@
-## 📘 Documentation
+<details>
+  <summary>🚀 Getting Started</summary>
 
-- [Home](Home)
-
-## 🚀 Getting Started
 - [Installation](Test)
-    - Hejsan
+  - Hejsan
+  - Another step
 
-📄 [View all pages](https://github.com/<username>/<repo>/wiki/_pages)
+</details>
