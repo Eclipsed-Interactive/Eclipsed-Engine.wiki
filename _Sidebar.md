@@ -7,19 +7,15 @@
 >   >   > <details>
 >   >   >   <summary>🔹 1.1.1 MATH 🔹</summary>
 >   >   >
->   >   >   - Hejsan
+>   >   >   - [Vector2](Modules/Core/Math/Vector2.md)
 >   >   >
 >   >   > </details>
 >   >
 >   > </details>
->
-> </details>
-
-> <details>
->   <summary>🚀 2</summary>
->
->   - [Installation](Test)
->     - Hejsan
->     - Another step
+>   >
+>   > <details>
+>   >   <summary>🔹 1.2 ASSET 🔹</summary>
+>   >
+>   > </details>
 >
 > </details>
