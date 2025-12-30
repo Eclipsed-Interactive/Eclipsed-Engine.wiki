@@ -1,5 +1,6 @@
 > <details>
->   <summary>🚀 **1**</summary>
+>   <summary>🚀 🔹 1. GETTING STARTED 🔹</summary>
+
 >
 >   - [Installation](Test)
 >     - Hejsan
