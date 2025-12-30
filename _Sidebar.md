@@ -1,12 +1,18 @@
 > <details>
 >   <summary>🔹 1. MODULES 🔹</summary>
+>
 >   > <details>
 >   >   <summary>🔹 1.1 CORE 🔹</summary>
+>   >
 >   >   > <details>
->   >   >    <summary>🔹 1.1.1 MATH 🔹</summary>
->   >   >    - Hejsan
+>   >   >   <summary>🔹 1.1.1 MATH 🔹</summary>
+>   >
+>   >   >   - Hejsan
+>   >   >
 >   >   > </details>
+>   >
 >   > </details>
+>
 > </details>
 
 > <details>
