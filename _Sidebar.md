@@ -1,5 +1,5 @@
 > <details>
->   <summary>🚀 1</summary>
+>   <summary>🚀 **1**</summary>
 >
 >   - [Installation](Test)
 >     - Hejsan
