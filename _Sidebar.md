@@ -1,10 +1,10 @@
-### 🌒 Eclipsed Engine
+# 🌒 Eclipsed Engine
 
 **[[🏠 Home|Home]]**
 
 ---
 
-<details open>
+<details>
 <summary><b>🪞 Reflection</b></summary>
 
 - [[Type Attributes]]
@@ -12,3 +12,11 @@
 </details>
 
 ---
+
+<details>
+<summary><b>🗂️ Assets</b></summary>
+
+- [[Asset Pipeline]]
+- [[Asset Database]]
+
+</details>
